@@ -15,7 +15,14 @@ Mindset shift is foundational.
 
 **2. Clearly Define Your Customers & Personas**
 
-Platform users are **not homogeneous**. Common personas: Application developers, SRE/Ops, Security & Risk, Compliance/Audit, Cloud FinOps, Platform engineers themselves.
+Platform users are **not homogeneous**. 
+Common personas:
+- Application developers
+- SRE/Ops
+- Security & Risk
+- Compliance/Audit
+- Cloud FinOps
+- Platform engineers themselves.
 
 Best practices:
 - Document persona-specific needs and friction points
